@@ -281,7 +281,8 @@ img, svg { display: block; }
 }
 
 .audience-switch {
-  display: inline-flex;
+  display: flex;
+  width: fit-content;
   padding: 4px;
   border-radius: var(--radius-pill);
   background: rgba(15, 24, 41, 0.85);
