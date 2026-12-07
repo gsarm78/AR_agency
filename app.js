@@ -192,15 +192,25 @@
       lead: 'A specialist recruitment desk built by Theodora Georgiou. We place vetted CISOs, Quantum Architects, and Post-Quantum Cryptographers—calibrated with AlphaRigel’s hiring-side frameworks so you only meet high-conviction finalists.',
       ctaText: 'Brief a Confidential Search →',
       ctaTarget: 'client',
-      secondaryText: 'View Active Mandates'
+      secondaryText: 'View Active Mandates',
+      metrics: [
+        { val: '~10 Years Hiring-Side', lbl: 'Placing technical teams across Europe, US & Asia' },
+        { val: 'Deep-Tech & Frontier Teams', lbl: 'Built mission-critical technical teams from scratch' },
+        { val: '#1 Tech Consultant in Europe', lbl: 'Awarded across SThree’s 23-country network' }
+      ]
     },
     candidate: {
-      eyebrow: 'Confidential Representation • Top 1% Deep-Tech Talent',
-      title: 'Defining roles, <span class="accent-orange">represented with rigor.</span>',
-      lead: 'Skip generic recruiter spam. We represent Principal Security Architects, CISOs, Quantum Physicists, and PQC Engineers with confidential access to unadvertised mandates, transparent compensation data, and AlphaRigel interview calibration.',
-      ctaText: 'Join the Confidential Network →',
+      eyebrow: 'For Top-1% Cyber, Quantum & PQC Talent',
+      title: 'The best roles aren’t posted. <span class="accent-orange">Get in the room. Walk out with the offer.</span>',
+      lead: 'No clueless recruiters. No ATS black holes. Direct confidential intros to CTOs, CISOs & Quantum VPs, backed by free AlphaRigel interview coaching and hard-nosed equity negotiation.',
+      ctaText: 'Unlock Confidential Roles →',
       ctaTarget: 'candidate',
-      secondaryText: 'Browse Open Mandates'
+      secondaryText: 'See Live Mandates',
+      metrics: [
+        { val: 'Unadvertised Mandates', lbl: 'Direct to CTOs, CISOs & Quantum VPs' },
+        { val: 'Free AlphaRigel Prep', lbl: 'Walk into final panels sharper than anyone else' },
+        { val: 'You Own Your Privacy', lbl: 'Zero CV sharing without written sign-off' }
+      ]
     }
   };
 
@@ -209,6 +219,7 @@
   const heroLead = document.getElementById('hero-lead');
   const heroCtaPrimary = document.getElementById('hero-cta-primary');
   const heroCtaSecondary = document.getElementById('hero-cta-secondary');
+  const heroMetrics = document.getElementById('hero-metrics');
 
   document.querySelectorAll('.audience-switch__btn').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -224,6 +235,17 @@
       heroCtaPrimary.textContent = cfg.ctaText;
       heroCtaPrimary.dataset.intakeTrigger = cfg.ctaTarget;
       heroCtaSecondary.textContent = cfg.secondaryText;
+      if (heroMetrics && cfg.metrics) {
+        heroMetrics.innerHTML = cfg.metrics
+          .map(
+            (m) => `
+          <div>
+            <div class="metric__val">${m.val}</div>
+            <div class="metric__lbl">${m.lbl}</div>
+          </div>`
+          )
+          .join('');
+      }
     });
   });
 

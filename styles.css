@@ -293,12 +293,17 @@ img, svg { display: block; }
   padding: 7px 18px;
   border-radius: var(--radius-pill);
   border: none;
+  outline: none;
   background: transparent;
   color: var(--text-secondary);
   font-size: 0.82rem;
   font-weight: 600;
   cursor: pointer;
   transition: all var(--ease);
+}
+
+.audience-switch__btn:focus-visible {
+  box-shadow: 0 0 0 2px var(--accent-cyan);
 }
 
 .audience-switch__btn.active {
