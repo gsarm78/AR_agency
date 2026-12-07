@@ -189,7 +189,7 @@
     client: {
       eyebrow: 'Boutique Technical & Executive Search • Europe & US',
       title: 'Elite talent for <span class="accent-orange">Cybersecurity</span> &amp; <span class="accent-cyan">Quantum.</span>',
-      lead: 'A specialist recruitment desk built by Theodora Georgiou. We place vetted CISOs, Quantum Architects, and Post-Quantum Cryptographers—calibrated with AlphaRigel’s hiring-side frameworks so you only meet high-conviction finalists.',
+      lead: 'Stop wasting engineering hours on unvetted CVs. We quietly headhunt the passive top 1% of CISOs, Quantum Architects, and PQC Engineers, delivering 3 to 5 hire-ready finalists in 21 days.',
       ctaText: 'Brief a Confidential Search →',
       ctaTarget: 'client',
       secondaryText: 'View Active Mandates',
