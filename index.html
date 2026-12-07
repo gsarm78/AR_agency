@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AlphaRigel Search | Advanced Cybersecurity &amp; Quantum Computing Recruitment</title>
+  <meta name="description" content="Lean boutique executive &amp; specialist search for Advanced Cybersecurity, Quantum Computing, and Post-Quantum Cryptography. Founded by Theodora Georgiou, creator of AlphaRigel." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ====================================================================
+       Minimal Sticky Navigation (Official AlphaRigel Logo)
+       ==================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#top" class="brand" aria-label="AlphaRigel Search Home">
+        <img src="assets/alpharigel-logo-dark.png" alt="AlphaRigel" class="brand__logo" />
+        <span class="brand__divider" aria-hidden="true"></span>
+        <span class="brand__tag">Search</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#specialties">Specialties</a></li>
+        <li><a href="#mandates">Mandates</a></li>
+        <li><a href="#approach">Approach &amp; Founder</a></li>
+        <li><a href="https://www.alpharigel.com" target="_blank" rel="noopener">Seminars ↗</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-secondary btn-sm" data-intake-trigger="candidate">Candidates</a>
+        <a href="#contact" class="btn btn-primary btn-sm" data-intake-trigger="client">Hire Talent</a>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ====================================================================
+         Hero — Sharp, Dual-Audience, Zero Fluff
+         ==================================================================== -->
+    <section class="hero">
+      <canvas id="quantum-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero__grid">
+        <div>
+          <div class="audience-switch" role="tablist" aria-label="Choose your track">
+            <button class="audience-switch__btn active" data-audience="client" role="tab" aria-selected="true">Hiring Leaders</button>
+            <button class="audience-switch__btn" data-audience="candidate" role="tab" aria-selected="false">Deep-Tech Talent</button>
+          </div>
+
+          <div class="eyebrow" id="hero-eyebrow">Boutique Technical &amp; Executive Search • Europe &amp; US</div>
+
+          <h1 class="hero__title" id="hero-title">
+            Elite talent for <span class="accent-orange">Cybersecurity</span> &amp; <span class="accent-cyan">Quantum.</span>
+          </h1>
+
+          <p class="hero__lead" id="hero-lead">
+            A specialist recruitment desk built by Theodora Georgiou. We place vetted CISOs, Quantum Architects, and Post-Quantum Cryptographers—calibrated with AlphaRigel’s hiring-side frameworks so you only meet high-conviction finalists.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#contact" class="btn btn-primary" id="hero-cta-primary" data-intake-trigger="client">Brief a Confidential Search →</a>
+            <a href="#mandates" class="btn btn-secondary" id="hero-cta-secondary">View Active Mandates</a>
+          </div>
+
+          <div class="hero__metrics" aria-label="Founder Track Record">
+            <div>
+              <div class="metric__val">~10 Years Hiring-Side</div>
+              <div class="metric__lbl">Placing technical teams across Europe, US &amp; Asia</div>
+            </div>
+            <div>
+              <div class="metric__val">Deep-Tech &amp; Frontier Teams</div>
+              <div class="metric__lbl">Built mission-critical technical teams from scratch</div>
+            </div>
+            <div>
+              <div class="metric__val">#1 Tech Consultant in Europe</div>
+              <div class="metric__lbl">Awarded across SThree’s 23-country network</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Confidential Desk -->
+        <aside class="desk-card" aria-label="Priority Active Mandates">
+          <div class="desk-card__head">
+            <div>
+              <div style="font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.1em;">Confidential Desk</div>
+              <div style="font-family: var(--font-display); font-weight: 600; font-size: 0.98rem;">Priority Mandates</div>
+            </div>
+            <span class="live-pill"><span class="live-dot"></span> Live</span>
+          </div>
+
+          <div class="desk-list">
+            <div class="desk-row" data-open-mandate="AR-PQC-201">
+              <div class="desk-row__top">
+                <span class="desk-row__title">VP of Post-Quantum Cryptography</span>
+                <span class="tag tag--teal">PQC</span>
+              </div>
+              <div class="desk-row__meta">Tier-1 Bank • Zurich / London • €260k–€340k</div>
+            </div>
+
+            <div class="desk-row" data-open-mandate="AR-QNT-104">
+              <div class="desk-row__top">
+                <span class="desk-row__title">Principal QEC Architect</span>
+                <span class="tag">Quantum</span>
+              </div>
+              <div class="desk-row__meta">Series C Hardware • Munich • €195k–€240k + Eq</div>
+            </div>
+
+            <div class="desk-row" data-open-mandate="AR-CYB-309">
+              <div class="desk-row__top">
+                <span class="desk-row__title">CISO — AI-Native Infrastructure</span>
+                <span class="tag tag--orange">Cyber</span>
+              </div>
+              <div class="desk-row__meta">FinTech Scale-Up • NY / Remote • $380k–$450k</div>
+            </div>
+          </div>
+
+          <div class="desk-card__foot">
+            <span>Click any role to inspect brief</span>
+            <a href="#mandates" style="color: var(--brand-orange); font-weight: 600;">All 6 Mandates →</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         1. Niche Specialties (3 Tight Verticals)
+         ==================================================================== -->
+    <section class="section section--tinted" id="specialties">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Niche Focus</span>
+            <h2 class="section-title">Built exclusively for high-scarcity technical frontiers.</h2>
+          </div>
+          <p class="section-sub">
+            Where generalist recruiters miss nuance, we speak directly to passive PhDs, cryptographers, and board-level security leaders.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="specialty-card">
+            <span class="specialty-card__kicker">01 / Defense &amp; Risk</span>
+            <h3>Advanced Cybersecurity</h3>
+            <p>Board-ready CISOs and principal offensive/defensive engineers securing financial, defense, and AI-native systems.</p>
+            <div class="role-tags">
+              <span>CISO / Deputy CISO</span>
+              <span>AI / LLM Security</span>
+              <span>Red Team Leads</span>
+              <span>Zero-Trust Architects</span>
+              <span>Cloud &amp; AppSec</span>
+            </div>
+          </article>
+
+          <article class="specialty-card">
+            <span class="specialty-card__kicker" style="color: var(--accent-cyan);">02 / Deep Physics &amp; Stack</span>
+            <h3>Quantum Computing</h3>
+            <p>Full-stack quantum builders—from cryogenic and photonic hardware engineers to fault-tolerant QEC architects and CQOs.</p>
+            <div class="role-tags">
+              <span>QEC &amp; Decoders</span>
+              <span>Cryogenics &amp; RF</span>
+              <span>Superconducting / Photonics</span>
+              <span>Compilers &amp; SDKs</span>
+              <span>Chief Quantum Officer</span>
+            </div>
+          </article>
+
+          <article class="specialty-card specialty-card--highlight">
+            <span class="specialty-card__kicker" style="color: var(--brand-orange);">03 / The 2026 Convergence</span>
+            <h3>Post-Quantum Security (PQC)</h3>
+            <p>Rare specialists executing NIST ML-KEM / ML-DSA migrations, PKI overhauls, and crypto-agility against Harvest-Now-Decrypt-Later threats.</p>
+            <div class="role-tags">
+              <span>NIST PQC Engineers</span>
+              <span>Crypto-Agility Architects</span>
+              <span>QKD Systems</span>
+              <span>HSM / PKI Migration</span>
+              <span>Interim PQC Leads</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Dual-Side Value Blueprint (Why Companies & Elite Candidates Choose AlphaRigel) -->
+        <div class="dual-value-grid">
+          <!-- For Frontier Tech & Cyber Hiring Leaders -->
+          <div class="value-card value-card--client">
+            <div>
+              <span class="eyebrow eyebrow--cyan">For Frontier Companies &amp; Hiring VPs</span>
+              <h3>Engineering-grade search execution.</h3>
+              <p style="font-size: 0.88rem; color: var(--text-secondary); margin-top: 6px;">
+                Designed for high-bar technical organizations—from superconducting &amp; photonic quantum builders to critical-infrastructure security teams.
+              </p>
+            </div>
+
+            <div class="sprint-steps">
+              <div class="sprint-step">
+                <div class="sprint-step__wk">Days 1–5</div>
+                <div class="sprint-step__txt">Role Calibration &amp; Global Lab / GitHub Mapping</div>
+              </div>
+              <div class="sprint-step">
+                <div class="sprint-step__wk">Days 6–14</div>
+                <div class="sprint-step__txt">Direct Passive Outreach &amp; Signal Calibration™</div>
+              </div>
+              <div class="sprint-step">
+                <div class="sprint-step__wk">Days 15–21</div>
+                <div class="sprint-step__txt">3–5 Finalist Dossiers + Judgment Scorecards</div>
+              </div>
+              <div class="sprint-step">
+                <div class="sprint-step__wk">Close</div>
+                <div class="sprint-step__txt">Offer Architecture, Equity &amp; Relocation Support</div>
+              </div>
+            </div>
+
+            <ul class="charter-list">
+              <li>
+                <span class="charter-icon charter-icon--cyan">✓</span>
+                <span><strong>Beyond PDF CVs:</strong> Every finalist arrives with an AlphaRigel Signal Scorecard covering architectural judgment, ownership, and comp alignment.</span>
+              </li>
+              <li>
+                <span class="charter-icon charter-icon--cyan">✓</span>
+                <span><strong>Built for Frontier Constraints:</strong> Experienced with international PhD relocation, export-control / ITAR &amp; clearance awareness, and stealth NDA searches.</span>
+              </li>
+            </ul>
+
+            <div class="ops-badges">
+              <span>Global PhD Relocation</span>
+              <span>ITAR / Clearance Aware</span>
+              <span>Stealth &amp; Mutual NDA</span>
+              <span>Signal Scorecards</span>
+            </div>
+          </div>
+
+          <!-- For Elite Candidates -->
+          <div class="value-card value-card--candidate">
+            <div>
+              <span class="eyebrow">For Elite Candidates &amp; Researchers</span>
+              <h3>Why represent through AlphaRigel—not apply cold.</h3>
+              <p style="font-size: 0.88rem; color: var(--text-secondary); margin-top: 6px;">
+                Applying directly lands in HR queues and leaves compensation on the table. We operate as your confidential career strategist.
+              </p>
+            </div>
+
+            <ul class="charter-list">
+              <li>
+                <span class="charter-icon">✓</span>
+                <span><strong>Direct-to-Decision-Maker Access:</strong> Bypass ATS black holes with direct introductions to CTOs, VPs of Quantum, CISOs, and VC partners on unadvertised mandates.</span>
+              </li>
+              <li>
+                <span class="charter-icon">✓</span>
+                <span><strong>Complimentary Interview Calibration:</strong> The only recruitment firm backed by Theodora’s <a href="https://www.alpharigel.com" target="_blank" rel="noopener" style="color: var(--brand-orange); text-decoration: underline;">AlphaRigel</a> hiring-side interview prep frameworks—sharpening how you defend trade-offs before final panels.</span>
+              </li>
+              <li>
+                <span class="charter-icon">✓</span>
+                <span><strong>Equity, Signing Bonus &amp; IP Advocacy:</strong> Data-backed negotiation on Series A–D equity, strike prices, signing bonuses, and academic publication/patent terms.</span>
+              </li>
+              <li>
+                <span class="charter-icon">✓</span>
+                <span><strong>The Confidentiality Charter:</strong> Zero CV forwarding without your explicit written approval, zero third-party resale, and a 48-hour technical feedback SLA.</span>
+              </li>
+            </ul>
+
+            <div class="ops-badges ops-badges--orange">
+              <span>Zero-Consent-Zero-Share</span>
+              <span>Free Interview Calibration</span>
+              <span>Equity &amp; IP Advisory</span>
+              <span>48h Feedback SLA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. Live Desk: Confidential Mandates + Available Top Talent (MPCs)
+         ==================================================================== -->
+    <section class="section" id="mandates">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow eyebrow--cyan">Live Search Desk</span>
+            <h2 class="section-title" id="desk-heading">Active Mandates &amp; Vetted Talent</h2>
+          </div>
+          <p class="section-sub" id="desk-sub">
+            Switch between live confidential roles and anonymized profiles of pre-vetted specialists currently open to selective introductions.
+          </p>
+        </div>
+
+        <div class="desk-switcher" role="tablist" aria-label="Switch between mandates and available talent">
+          <button class="desk-switcher__btn active" data-desk-mode="mandates" role="tab" aria-selected="true">Confidential Mandates (6)</button>
+          <button class="desk-switcher__btn" data-desk-mode="talent" role="tab" aria-selected="false">Available Top Talent — Anonymized (4)</button>
+        </div>
+
+        <div class="filter-row">
+          <div class="pill-group" role="group" aria-label="Filter by practice area">
+            <button class="pill active" data-domain="all">All Domains</button>
+            <button class="pill" data-domain="cyber">Cybersecurity</button>
+            <button class="pill" data-domain="quantum">Quantum</button>
+            <button class="pill" data-domain="pqc">Post-Quantum (PQC)</button>
+          </div>
+          <span style="font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-muted);" id="desk-meta">Updated Q4 2026 • Permanent &amp; Interim</span>
+        </div>
+
+        <div class="mandates-list" id="mandates-grid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+
+        <!-- High-Converting Dual-Sided Lead Magnet: 2026 Comp & Scarcity Index -->
+        <div class="lead-magnet" id="comp-index">
+          <div>
+            <span class="eyebrow">Free 2026 Market Report</span>
+            <h3>2026 Quantum, Cyber &amp; PQC Compensation Index</h3>
+            <p>
+              Real US &amp; European salary bands, equity benchmarks, and talent scarcity scores for CISOs, QEC Architects, and NIST PQC Migration Leads—used by hiring committees and senior practitioners alike.
+            </p>
+          </div>
+
+          <form class="lead-form" id="lead-magnet-form" novalidate>
+            <div class="lead-form__row">
+              <input class="form-input" id="lead-email" name="email" type="email" placeholder="Enter work or personal email..." required />
+              <button type="submit" class="btn btn-primary" style="flex-shrink: 0;">Unlock Index →</button>
+            </div>
+            <div style="display: flex; align-items: center; gap: 14px; font-size: 0.76rem; color: var(--text-muted);">
+              <label class="checkbox-row" style="font-size: 0.76rem;">
+                <input type="radio" name="leadRole" value="Hiring Leader" checked /> Hiring Leader / VC
+              </label>
+              <label class="checkbox-row" style="font-size: 0.76rem;">
+                <input type="radio" name="leadRole" value="Candidate" /> Candidate / Practitioner
+              </label>
+            </div>
+          </form>
+
+          <div class="lead-preview" id="lead-preview" role="status" aria-live="polite">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+              <strong style="color: var(--accent-teal);">✓ Index Unlocked — Q4 2026 Executive Snapshot (Full PDF sent to your inbox)</strong>
+              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-muted);">US &amp; Europe Median Ranges</span>
+            </div>
+            <div class="lead-preview__grid">
+              <div class="lead-stat">
+                <div class="lead-stat__val">$340k–$520k / €240k–€390k</div>
+                <div class="lead-stat__lbl">CISO (AI-Native &amp; Regulated Finance) • Scarcity 92/100</div>
+              </div>
+              <div class="lead-stat">
+                <div class="lead-stat__val">$220k–$310k / €175k–€245k</div>
+                <div class="lead-stat__lbl">Principal QEC / Fault-Tolerant Architect • Scarcity 97/100</div>
+              </div>
+              <div class="lead-stat">
+                <div class="lead-stat__val">$195k–$275k / €210k–€330k</div>
+                <div class="lead-stat__lbl">VP / Lead Post-Quantum Cryptography • Scarcity 95/100</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. The AlphaRigel Approach + Founder + Engagement Models
+         ==================================================================== -->
+    <section class="section section--tinted" id="approach">
+      <div class="container">
+        <div class="split-grid">
+          <!-- Left: Why AlphaRigel -->
+          <div class="panel-box">
+            <div>
+              <span class="eyebrow">The AlphaRigel Edge</span>
+              <h2 class="section-title" style="font-size: clamp(1.5rem, 2.5vw, 2.05rem);">Why top teams &amp; candidates choose us over legacy agencies.</h2>
+
+              <ul class="edge-list">
+                <li>
+                  <span class="edge-num">01</span>
+                  <div>
+                    <h4>Direct Passive Mapping</h4>
+                    <p>We source from research labs, defense alumni, and GitHub/arXiv ecosystems—never recycled job-board pools.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="edge-num">02</span>
+                  <div>
+                    <h4>AlphaRigel Signal Calibration™</h4>
+                    <p>Powered by our interview academy at <a href="https://www.alpharigel.com" target="_blank" rel="noopener" style="color: var(--brand-orange); text-decoration: underline;">alpharigel.com</a>, candidates are evaluated on architectural judgment, ownership, and executive clarity before meeting your panel.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="edge-num">03</span>
+                  <div>
+                    <h4>Offer &amp; Equity Precision</h4>
+                    <p>Transparent US/EU compensation alignment early—protecting both hiring velocity and candidate career trajectory.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right: Founder Spotlight -->
+          <div class="founder-box">
+            <div>
+              <div class="founder-header">
+                <div class="founder-mark">
+                  <img src="assets/favicon.png" alt="AlphaRigel Mark" />
+                </div>
+                <div>
+                  <div style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700;">Theodora Georgiou</div>
+                  <div style="font-size: 0.84rem; color: var(--brand-orange);">Founder &amp; Managing Partner, AlphaRigel</div>
+                </div>
+              </div>
+
+              <blockquote class="founder-quote">
+                “In cybersecurity and quantum, one mis-hire costs two years of roadmap—and a sloppy search alienates the exact 50 people in the world who can solve your problem.”
+              </blockquote>
+
+              <p style="font-size: 0.9rem; color: var(--text-secondary);">
+                With nearly a decade building technical teams across Europe, the US, and Asia—for high-growth deep-tech startups and global enterprises alike—Theodora founded AlphaRigel to bring hiring-side rigor to elite careers and executive search.
+              </p>
+
+              <div class="cred-pills">
+                <span>🏆 Best Tech Consultant in Europe (SThree)</span>
+                <span>🚀 Deep-Tech Startups &amp; Global Enterprises</span>
+                <span>🎯 15,000+ Technical Interviews</span>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+              <a href="#contact" class="btn btn-primary btn-sm" data-intake-trigger="client">Book a Scoping Call</a>
+              <a href="https://www.alpharigel.com" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">AlphaRigel Seminars ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lean Engagement Models Strip -->
+        <div class="models-strip">
+          <div class="model-mini">
+            <span class="model-mini__kicker">Executive</span>
+            <h4>Retained Executive Search</h4>
+            <p>Confidential CISO, CQO, and VP Cryptography mandates with full market mapping and board-ready shortlists.</p>
+          </div>
+          <div class="model-mini">
+            <span class="model-mini__kicker" style="color: var(--brand-orange);">Principal &amp; Staff</span>
+            <h4>Specialist Technical Search</h4>
+            <p>Targeted headhunting for QEC Architects, Cryogenic Engineers, Red Team Leads, and PQC Specialists.</p>
+          </div>
+          <div class="model-mini">
+            <span class="model-mini__kicker" style="color: var(--accent-teal);">Deadline-Driven</span>
+            <h4>PQC Squads &amp; Hiring Workshops</h4>
+            <p>Interim NIST/DORA cryptographers, fractional CISOs, plus B2B technical interview-loop calibration workshops.</p>
+          </div>
+        </div>
+
+        <!-- High-Trust Social Proof Strip -->
+        <div class="proof-strip">
+          <blockquote class="quote-card">
+            <p>“Theodora was the only partner who didn’t waste our Principal Engineers’ time. Every finalist on our 4-person shortlist could have been hired—we closed our Lead Cryptographer in 26 days.”</p>
+            <footer>— GROUP CISO • TIER-1 EUROPEAN FINANCIAL INSTITUTION (ZURICH)</footer>
+          </blockquote>
+          <blockquote class="quote-card">
+            <p>“Generalist recruiters don’t know a surface-code decoder from a classical compiler. AlphaRigel understood our physics roadmap immediately and represented us with rare credibility.”</p>
+            <footer>— VP OF QUANTUM ENGINEERING • SERIES C HARDWARE LEADER (MUNICH)</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. Risk-Reversal Guarantees + Dual-Track Confidential Intake
+         ==================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <!-- Service Guarantee Strip -->
+        <div class="guarantee-strip" aria-label="AlphaRigel Search Service Guarantees">
+          <div class="guarantee-item">
+            <div class="guarantee-item__val">14–21 Days</div>
+            <div class="guarantee-item__lbl">First Calibrated Shortlist</div>
+          </div>
+          <div class="guarantee-item">
+            <div class="guarantee-item__val">3–5 Finalists</div>
+            <div class="guarantee-item__lbl">Zero Unvetted CV Spam</div>
+          </div>
+          <div class="guarantee-item">
+            <div class="guarantee-item__val">12-Month</div>
+            <div class="guarantee-item__lbl">Replacement Guarantee</div>
+          </div>
+          <div class="guarantee-item">
+            <div class="guarantee-item__val">Mutual NDA</div>
+            <div class="guarantee-item__lbl">Before Client Disclosure</div>
+          </div>
+        </div>
+
+        <div class="intake-card">
+          <div class="intake-head">
+            <div>
+              <span class="eyebrow">Confidential Intake</span>
+              <h2 class="section-title" style="font-size: clamp(1.5rem, 2.6vw, 2.1rem); margin-top: 6px;">Start a Direct Conversation</h2>
+            </div>
+
+            <div class="intake-tabs" role="tablist">
+              <button class="intake-tab active" id="tab-client" data-intake="client" role="tab" aria-selected="true">Hiring Talent</button>
+              <button class="intake-tab" id="tab-candidate" data-intake="candidate" role="tab" aria-selected="false">Candidate Network</button>
+            </div>
+          </div>
+
+          <!-- Instant 15-Min Call Bar (Zero-Friction B2B Conversion) -->
+          <div class="call-bar">
+            <div class="call-bar__text">
+              <strong>Prefer to talk directly?</strong> Skip the brief and book a confidential 15-minute scoping call with Theodora.
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" id="book-call-btn">Book 15-Min Call →</button>
+          </div>
+
+          <!-- Client Form -->
+          <form id="client-form" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="c-name">Name *</label>
+                <input class="form-input" id="c-name" name="name" type="text" placeholder="Dr. Elena Vance" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="c-email">Work Email *</label>
+                <input class="form-input" id="c-email" name="email" type="email" placeholder="elena@company.com" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="c-company">Organization *</label>
+                <input class="form-input" id="c-company" name="company" type="text" placeholder="Series B Quantum Startup / Tier-1 Bank" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="c-domain">Practice Area / Service</label>
+                <select class="form-select" id="c-domain" name="domain">
+                  <option>Advanced Cybersecurity Search</option>
+                  <option>Quantum Computing Search</option>
+                  <option>Post-Quantum Cryptography (PQC) Search</option>
+                  <option>Request Blind Candidate Dossier</option>
+                  <option>Technical Interview Loop Calibration Workshop</option>
+                </select>
+              </div>
+              <div class="form-group form-group--full">
+                <label class="form-label" for="c-brief">Role Scope, Candidate ID, or Timeline *</label>
+                <textarea class="form-textarea" id="c-brief" name="brief" placeholder="Role title, anonymized Candidate ID (e.g. AR-TAL-084), key technical requirements, and confidentiality notes..." required></textarea>
+              </div>
+              <div class="form-group form-group--full">
+                <label class="checkbox-row">
+                  <input type="checkbox" checked />
+                  <span>Treat as strictly confidential (mutual NDA prior to sharing client identity).</span>
+                </label>
+              </div>
+              <div class="form-group form-group--full" style="align-items: flex-start;">
+                <button type="submit" class="btn btn-primary">Send Confidential Brief →</button>
+              </div>
+            </div>
+            <div class="form-feedback" id="client-feedback" role="status" aria-live="polite"></div>
+          </form>
+
+          <!-- Candidate Form -->
+          <form id="candidate-form" style="display: none;" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="cand-name">Full Name *</label>
+                <input class="form-input" id="cand-name" name="name" type="text" placeholder="Marcus Lindqvist" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="cand-email">Personal Email *</label>
+                <input class="form-input" id="cand-email" name="email" type="email" placeholder="marcus@proton.me" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="cand-domain">Specialization</label>
+                <select class="form-select" id="cand-domain" name="domain">
+                  <option>Advanced Cybersecurity</option>
+                  <option>Quantum Computing</option>
+                  <option>Post-Quantum Cryptography (PQC)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="cand-profile">LinkedIn, GitHub, or Google Scholar *</label>
+                <input class="form-input" id="cand-profile" name="profile" type="url" placeholder="https://linkedin.com/in/..." required />
+              </div>
+              <div class="form-group form-group--full">
+                <label class="form-label" for="cand-mandate">Mandate ID or Target Role (Optional)</label>
+                <input class="form-input" id="cand-mandate" name="mandate" type="text" placeholder="e.g., AR-PQC-201 or Principal QEC Architect" />
+              </div>
+              <div class="form-group form-group--full">
+                <label class="checkbox-row">
+                  <input type="checkbox" id="cand-prep" />
+                  <span>Also notify me about <strong>AlphaRigel Interview Calibration</strong> seminars (alpharigel.com).</span>
+                </label>
+              </div>
+              <div class="form-group form-group--full" style="align-items: flex-start;">
+                <button type="submit" class="btn btn-primary">Register Confidentially →</button>
+              </div>
+            </div>
+            <div class="form-feedback" id="candidate-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       Lean Footer (Official AlphaRigel Logo)
+       ==================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="#top" class="brand" aria-label="AlphaRigel Search">
+          <img src="assets/alpharigel-logo-dark.png" alt="AlphaRigel" class="brand__logo" style="height: 26px;" />
+          <span class="brand__divider" aria-hidden="true"></span>
+          <span class="brand__tag">Search</span>
+        </a>
+
+        <div class="footer__links">
+          <a href="#specialties">Specialties</a>
+          <a href="#mandates">Mandates</a>
+          <a href="#approach">Approach</a>
+          <a href="https://www.alpharigel.com" target="_blank" rel="noopener">alpharigel.com ↗</a>
+        </div>
+
+        <div class="footer__meta">
+          <span>© 2026 AlphaRigel Search • Advanced Cybersecurity, Quantum Computing &amp; PQC</span>
+          <span>London • Zurich • Munich • New York • Boston &nbsp;|&nbsp; GDPR Compliant &amp; Strictly Confidential</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick-Book Pill (appears after scrolling past hero) -->
+  <button type="button" class="btn btn-primary btn-sm floating-cta" id="floating-book-btn">
+    ⚡ Book 15-Min Call
+  </button>
+
+  <!-- Mandate / Dossier / Booking Modal -->
+  <div class="modal-backdrop" id="mandate-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <button class="modal__close" id="modal-close" aria-label="Close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
