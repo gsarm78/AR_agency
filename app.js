@@ -469,10 +469,12 @@
   renderDesk();
 
   /* ------------------------------------------------------------------------
-     6. Lead Magnet: 2026 Comp & Scarcity Index Unlock
+     6. Lead Magnet: 2026 Comp & Scarcity Index Unlock (Dual-Edition Routing)
      ------------------------------------------------------------------------ */
   const leadForm = document.getElementById('lead-magnet-form');
   const leadPreview = document.getElementById('lead-preview');
+  const leadPreviewTitle = document.getElementById('lead-preview-title');
+  const leadReportLink = document.getElementById('lead-report-link');
 
   if (leadForm && leadPreview) {
     leadForm.addEventListener('submit', (e) => {
@@ -481,6 +483,22 @@
         leadForm.reportValidity();
         return;
       }
+      const fd = new FormData(leadForm);
+      const role = fd.get('leadRole') || 'Hiring Leader';
+      const isCandidate = role === 'Candidate';
+
+      if (leadPreviewTitle && leadReportLink) {
+        if (isCandidate) {
+          leadPreviewTitle.textContent = '✓ Candidate & Practitioner Edition Unlocked';
+          leadReportLink.href = 'reports/candidate-index-2026.html';
+          leadReportLink.textContent = 'Open Candidate Playbook (PDF) →';
+        } else {
+          leadPreviewTitle.textContent = '✓ Hiring Leader & VC Edition Unlocked';
+          leadReportLink.href = 'reports/hiring-leader-index-2026.html';
+          leadReportLink.textContent = 'Open Hiring Leader Report (PDF) →';
+        }
+      }
+
       leadPreview.classList.add('visible');
       leadForm.reset();
     });
